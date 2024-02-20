@@ -1,0 +1,13 @@
+# Ignore artifacts:
+dist
+**/coverage/*
+**/configurations/.env.**
+**/.git
+**/.svn
+**/.hg
+**/node_modules
+logs
+package-lock.json
+
+# Ignore all HTML files:
+*.html
