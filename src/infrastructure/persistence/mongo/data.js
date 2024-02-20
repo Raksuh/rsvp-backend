@@ -301,7 +301,7 @@ export const events = [...Array(24)].map(() => {
     startDate,
     endDate,
     location,
-    // registrationEndDate ?
+    registrationEndDate: null,
     description,
     status,
     organizer: sample(users)._id,
